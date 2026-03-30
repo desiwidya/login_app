@@ -1,0 +1,15 @@
+[
+    {
+        "nama_pelanggan": null,
+        "alamat": null,
+        "fakta_lapangan": null,
+        "foto": [
+            {
+                "jenis": "barcode",
+                "judul": "barcode",
+                "keterangan": "ya",
+                "file": "1770361235_Screenshot (20).png"
+            }
+        ]
+    }
+]
